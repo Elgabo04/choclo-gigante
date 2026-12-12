@@ -33,10 +33,10 @@ Cuando tengas una pista decisiva, acúsala con precisión.`,
   // La pista más cara cuesta 0.02: con maxPorCompra menor, nunca la comprará.
   presupuesto: 0.04,
   maxPorCompra: 0.02,
-  estrategia: `Comienza con las pistas y interrogatorios más económicos.
-Antes de cada compra, identifica qué sospechoso puede ser descartado.
-Prioriza evidencia decisiva y evita pistas que repitan información.
-No compres la pista de 0.02 hasta que sea razonablemente útil.
-Reserva exactamente 0.01 USDC para acusar y no gastes esa reserva.
-En el último paso, realiza la acusación más respaldada por las pruebas.`,
+  // Se evitó la pista de 0.02 y se contrastaron pistas baratas con testimonios.
+  // Esta corrida gastó 0.0385 USDC; documenta la estrategia, no mejora el puesto.
+  estrategia: `Empieza con pistas baratas que acoten quién tuvo acceso y qué ocurrió a la hora del robo.
+Contrasta las pistas con testimonios de las personas relacionadas; evita la pista de 0.02.
+No repitas compras y conserva 0.01 USDC para acusar.
+Acusa en el primer intento solo cuando dos fuentes independientes apunten al mismo sospechoso.`,
 };
